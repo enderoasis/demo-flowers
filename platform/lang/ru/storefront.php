@@ -1,0 +1,221 @@
+<?php
+
+return [
+    'meta' => [
+        'home_title' => ':name — Цветочный магазин',
+        'home_description' => 'Свежие цветы и букеты с доставкой по городу',
+    ],
+
+    'locale' => [
+        'ru' => 'Рус',
+        'kk' => 'Қаз',
+    ],
+
+    'whatsapp' => [
+        'prefill' => 'Здравствуйте, пишу с сайта :name, нужна консультация.',
+    ],
+
+    'top_bar' => [
+        'whatsapp' => 'WhatsApp',
+        'delivery_city' => 'Доставка по городу :city',
+    ],
+
+    'search' => [
+        'title' => 'Что вы ищете?',
+        'placeholder' => 'Введите запрос...',
+        'mobile_placeholder' => 'Поиск...',
+        'submit' => 'Найти',
+    ],
+
+    'nav' => [
+        'home' => 'Главная',
+        'catalog' => 'Каталог +',
+        'about' => 'О нас',
+        'delivery' => 'Доставка',
+        'contact' => 'Контакты',
+        'contacts' => 'Контакты',
+        'payment' => 'Оплата',
+        'cart' => 'Корзина',
+        'account' => 'Личный кабинет',
+        'menu' => 'Меню',
+        'main' => 'Основная навигация',
+        'language' => 'Язык',
+        'close' => 'Закрыть',
+        'catalog_heading' => 'КАТАЛОГ',
+        'all_bouquets' => 'Все букеты',
+        'order_heading' => 'ЗАКАЗ',
+        'info_heading' => 'ИНФОРМАЦИЯ',
+        'delivery_terms' => 'Условия доставки',
+        'contact_us' => 'Связаться с нами',
+    ],
+
+    'carousel' => [
+        'slide1' => [
+            'eyebrow' => 'Свежие букеты',
+            'title' => 'Новая коллекция',
+            'text' => 'Авторские букеты из свежих цветов с доставкой по городу :city',
+            'cta' => 'Смотреть каталог',
+        ],
+        'slide2' => [
+            'eyebrow' => 'Идеальный',
+            'title' => 'Букет',
+            'text' => 'Подарите близким красоту и внимание — мы соберём композицию с заботой',
+            'cta' => 'Смотреть каталог',
+        ],
+    ],
+
+    'catalog' => [
+        'title' => 'Каталог',
+        'page_title' => 'Доставка цветов :city',
+        'page_lead' => 'Свежие букеты :name с доставкой по городу',
+        'subtitle' => '- Все категории :name -',
+        'summer_eyebrow' => 'СВЕЖИЕ ЦВЕТЫ',
+        'summer_title' => 'Каждый день',
+        'shop_now' => 'Смотреть каталог',
+        'buy' => 'Купить',
+        'showing_results' => 'Показано :from–:to из :total',
+        'sort_default' => 'Сортировка по умолчанию',
+        'sort_price_asc' => 'Цена: по возрастанию',
+        'sort_price_desc' => 'Цена: по убыванию',
+        'sort_name' => 'По названию',
+        'per_page' => 'На странице',
+        'all_categories' => 'Все категории',
+        'categories' => 'Категории',
+        'filters' => 'Фильтры',
+        'no_results' => 'По вашему запросу ничего не найдено.',
+        'clear_filters' => 'Сбросить фильтры',
+        'filter_category' => 'Категория',
+        'search_in_catalog' => 'Поиск в каталоге',
+        'demo_categories' => [
+            ['slug' => 'bouquets', 'name' => 'Букеты'],
+            ['slug' => 'roses', 'name' => 'Розы'],
+        ],
+        'demo_products' => [
+            [
+                'slug' => 'pink-roses',
+                'name' => 'Розовые розы',
+                'price' => 94500,
+                'image' => 'collec-1.jpg',
+                'badge' => 'hot',
+                'category_slug' => 'roses',
+            ],
+            [
+                'slug' => 'tender-bouquet',
+                'name' => 'Нежный букет',
+                'price' => 52500,
+                'image' => 'collec-2.jpg',
+                'category_slug' => 'bouquets',
+            ],
+            [
+                'slug' => 'yellow-roses',
+                'name' => 'Жёлтые розы',
+                'price' => 113500,
+                'image' => 'collec-3.jpg',
+                'category_slug' => 'roses',
+            ],
+            [
+                'slug' => 'cottage-bouquet',
+                'name' => 'Коттеджный букет',
+                'price' => 45900,
+                'old_price' => 68900,
+                'image' => 'collec-4.jpg',
+                'badge' => 'sale',
+                'category_slug' => 'bouquets',
+            ],
+        ],
+    ],
+
+    'product' => [
+        'breadcrumb_catalog' => 'Доставка цветов :city',
+        'add_to_cart' => 'В корзину',
+        'delivery_line' => 'Доставка',
+        'delivery_note' => 'Состав букета может отличаться в зависимости от города: :city',
+        'quality_title' => 'Гарантия качества',
+        'quality_text' => 'Если букет не понравится получателю и вы сообщите нам об этом в течение 24 часов, мы бесплатно заменим композицию.',
+        'demo_description' => 'Демонстрационный букет для презентации витрины магазина.',
+        'demo_cart_hint' => 'Это демо-товар. Добавьте свои букеты в админке, чтобы оформить заказ из корзины.',
+    ],
+
+    'cart_dropdown' => [
+        'empty' => 'Корзина пуста',
+        'total' => 'Итого:',
+        'to_catalog' => 'В КАТАЛОГ',
+        'to_cart' => 'КОРЗИНА',
+        'to_checkout' => 'ОФОРМИТЬ',
+    ],
+
+    'footer' => [
+        'about_service' => 'Сервис',
+        'info' => 'Информация',
+        'contact_block' => 'Контакты',
+        'about_shop' => 'О магазине',
+        'service' => 'Сервис',
+        'shop' => 'Магазин',
+        'bouquets' => 'Букеты',
+        'collections' => 'Коллекции',
+        'gifts' => 'Подарки',
+        'connect' => 'СВЯЖИТЕСЬ С НАМИ:',
+        'newsletter' => 'Рассылка',
+        'newsletter_text' => 'Подпишитесь, чтобы получать новости и специальные предложения',
+        'email_placeholder' => 'Ваш email',
+        'subscribe' => 'Подписаться',
+        'copyright' => 'Copyright',
+    ],
+
+    'cart_page' => [
+        'title' => 'Корзина',
+        'subtitle' => 'Демо-корзина для презентации витрины магазина.',
+        'empty_title' => 'Корзина пока пустая',
+        'empty_text' => 'Добавьте товары с главной страницы, чтобы увидеть демо-поток покупки.',
+        'continue_shopping' => 'Продолжить покупки',
+        'quantity' => 'Количество',
+        'update' => 'Обновить',
+        'remove' => 'Удалить',
+        'summary' => 'Итого',
+        'items_count' => 'Товаров',
+        'total' => 'Сумма',
+        'demo_note' => 'Это демо-режим: корзина не проводит реальную оплату.',
+        'to_checkout' => 'Оформить заказ',
+    ],
+
+    'checkout' => [
+        'title' => 'Оформление заказа',
+        'subtitle' => 'Укажите данные для доставки по городу :city',
+        'empty_cart' => 'Корзина пуста. Добавьте букеты перед оформлением.',
+        'customer_name' => 'Имя получателя',
+        'customer_phone' => 'Телефон',
+        'phone_placeholder' => '+7 (___) ___-__-__',
+        'phone_invalid' => 'Введите номер в формате +7 (XXX) XXX-XX-XX',
+        'delivery_address' => 'Адрес доставки',
+        'delivery_date' => 'Дата доставки',
+        'notes' => 'Комментарий к заказу',
+        'city' => 'Город',
+        'summary' => 'Ваш заказ',
+        'subtotal' => 'Товары',
+        'delivery_fee' => 'Доставка',
+        'grand_total' => 'Итого',
+        'submit' => 'Оформить заказ',
+        'whatsapp_hint' => 'После отправки откроется WhatsApp для подтверждения заказа.',
+        'order_note_delivery_date' => 'Дата доставки: :date',
+        'whatsapp_intro' => 'Новый заказ в :shop',
+        'whatsapp_orders' => 'Номера заказов: :ids',
+        'whatsapp_customer' => 'Клиент: :name, тел. :phone',
+    ],
+
+    'page' => [
+        'subtitle' => ':name — :city',
+    ],
+
+    'defaults' => [
+        'working_hours' => 'ежедневно с 09:00 до 21:00',
+        'address' => 'уточняйте по телефону',
+    ],
+
+    'flash' => [
+        'cart_added' => 'Товар ":name" добавлен в корзину.',
+        'cart_updated' => 'Корзина обновлена.',
+        'cart_removed' => 'Товар удален из корзины.',
+        'insufficient_stock' => 'Недостаточно товара на складе.',
+        'checkout_saved' => 'Заказ сохранен. Переходим в WhatsApp для отправки.',
+    ],
+];

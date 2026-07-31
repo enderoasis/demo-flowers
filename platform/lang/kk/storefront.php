@@ -1,0 +1,221 @@
+<?php
+
+return [
+    'meta' => [
+        'home_title' => ':name — Гүл дүкені',
+        'home_description' => 'Қала бойынша жеткізумен жаңа гүлдер мен букеттер',
+    ],
+
+    'locale' => [
+        'ru' => 'Рус',
+        'kk' => 'Қаз',
+    ],
+
+    'whatsapp' => [
+        'prefill' => 'Сәлеметсіз бе, :name сайтынан жазып отырмын, кеңес керек.',
+    ],
+
+    'top_bar' => [
+        'whatsapp' => 'WhatsApp',
+        'delivery_city' => 'Қала бойынша жеткізу: :city',
+    ],
+
+    'search' => [
+        'title' => 'Не іздейсіз?',
+        'placeholder' => 'Сұранысты енгізіңіз...',
+        'mobile_placeholder' => 'Іздеу...',
+        'submit' => 'Іздеу',
+    ],
+
+    'nav' => [
+        'home' => 'Басты бет',
+        'catalog' => 'Каталог +',
+        'about' => 'Біз туралы',
+        'delivery' => 'Жеткізу',
+        'contact' => 'Байланыс',
+        'contacts' => 'Байланыс',
+        'payment' => 'Төлем',
+        'cart' => 'Себет',
+        'account' => 'Жеке кабинет',
+        'menu' => 'Мәзір',
+        'main' => 'Негізгі навигация',
+        'language' => 'Тіл',
+        'close' => 'Жабу',
+        'catalog_heading' => 'КАТАЛОГ',
+        'all_bouquets' => 'Барлық букеттер',
+        'order_heading' => 'ТАПСЫРЫС',
+        'info_heading' => 'АҚПАРАТ',
+        'delivery_terms' => 'Жеткізу шарттары',
+        'contact_us' => 'Бізбен байланысу',
+    ],
+
+    'carousel' => [
+        'slide1' => [
+            'eyebrow' => 'Жаңа букеттер',
+            'title' => 'Жаңа коллекция',
+            'text' => ':city қаласында жеткізумен жасалған жаңа гүл композициялары',
+            'cta' => 'Каталогты көру',
+        ],
+        'slide2' => [
+            'eyebrow' => 'Тамаша',
+            'title' => 'Букет',
+            'text' => 'Жақындарыңызға қуаныш сыйлаңыз — біз букетті мейіріммен жинаймыз',
+            'cta' => 'Каталогты көру',
+        ],
+    ],
+
+    'catalog' => [
+        'title' => 'Каталог',
+        'page_title' => ':city қаласына гүл жеткізу',
+        'page_lead' => 'Қала бойынша :name жеткізумен жаңа букеттер',
+        'subtitle' => '- :name барлық санаттары -',
+        'summer_eyebrow' => 'ЖАҢА ГҮЛДЕР',
+        'summer_title' => 'Күн сайын',
+        'shop_now' => 'Каталогты көру',
+        'buy' => 'Сатып алу',
+        'showing_results' => 'Көрсетілген :from–:to / :total',
+        'sort_default' => 'Әдепкі сұрыптау',
+        'sort_price_asc' => 'Баға: өсу ретімен',
+        'sort_price_desc' => 'Баға: кему ретімен',
+        'sort_name' => 'Атауы бойынша',
+        'per_page' => 'Бетте',
+        'all_categories' => 'Барлық санаттар',
+        'categories' => 'Санаттар',
+        'filters' => 'Сүзгілер',
+        'no_results' => 'Сұраныс бойынша ештеңе табылмады.',
+        'clear_filters' => 'Сүзгілерді тазалау',
+        'filter_category' => 'Санат',
+        'search_in_catalog' => 'Каталогта іздеу',
+        'demo_categories' => [
+            ['slug' => 'bouquets', 'name' => 'Букеттер'],
+            ['slug' => 'roses', 'name' => 'Розалар'],
+        ],
+        'demo_products' => [
+            [
+                'slug' => 'pink-roses',
+                'name' => 'Қызғалдақ розалар',
+                'price' => 94500,
+                'image' => 'collec-1.jpg',
+                'badge' => 'hot',
+                'category_slug' => 'roses',
+            ],
+            [
+                'slug' => 'tender-bouquet',
+                'name' => 'Нәзік букет',
+                'price' => 52500,
+                'image' => 'collec-2.jpg',
+                'category_slug' => 'bouquets',
+            ],
+            [
+                'slug' => 'yellow-roses',
+                'name' => 'Сары розалар',
+                'price' => 113500,
+                'image' => 'collec-3.jpg',
+                'category_slug' => 'roses',
+            ],
+            [
+                'slug' => 'cottage-bouquet',
+                'name' => 'Коттедж букеті',
+                'price' => 45900,
+                'old_price' => 68900,
+                'image' => 'collec-4.jpg',
+                'badge' => 'sale',
+                'category_slug' => 'bouquets',
+            ],
+        ],
+    ],
+
+    'product' => [
+        'breadcrumb_catalog' => ':city қаласына гүл жеткізу',
+        'add_to_cart' => 'Себетке қосу',
+        'delivery_line' => 'Жеткізу',
+        'delivery_note' => 'Букет құрамы қалаға байланысты өзгеруі мүмкін: :city',
+        'quality_title' => 'Сапа кепілдігі',
+        'quality_text' => 'Букет алушыға ұнамаса және сіз 24 сағат ішінде хабарлассаңыз, біз композицияны тегін ауыстырамыз.',
+        'demo_description' => 'Дүкен витринасын көрсетуге арналған демо-букет.',
+        'demo_cart_hint' => 'Бұл демо-тауар. Себеттен тапсырыс беру үшін админнен өз букеттеріңізді қосыңыз.',
+    ],
+
+    'cart_dropdown' => [
+        'empty' => 'Себет бос',
+        'total' => 'Барлығы:',
+        'to_catalog' => 'КАТАЛОГҚА',
+        'to_cart' => 'СЕБЕТ',
+        'to_checkout' => 'ТАПСЫРЫС',
+    ],
+
+    'footer' => [
+        'about_service' => 'Қызмет',
+        'info' => 'Ақпарат',
+        'contact_block' => 'Байланыс',
+        'about_shop' => 'Дүкен туралы',
+        'service' => 'Қызмет',
+        'shop' => 'Дүкен',
+        'bouquets' => 'Букеттер',
+        'collections' => 'Коллекциялар',
+        'gifts' => 'Сыйлықтар',
+        'connect' => 'БІЗБЕН БАЙЛАНЫСЫҢЫЗ:',
+        'newsletter' => 'Жазылым',
+        'newsletter_text' => 'Жаңалықтар мен арнайы ұсыныстар алу үшін жазылыңыз',
+        'email_placeholder' => 'Сіздің email',
+        'subscribe' => 'Жазылу',
+        'copyright' => 'Copyright',
+    ],
+
+    'cart_page' => [
+        'title' => 'Себет',
+        'subtitle' => 'Дүкен витринасын көрсету үшін демо-себет.',
+        'empty_title' => 'Себет әлі бос',
+        'empty_text' => 'Сатып алу демо ағынын көру үшін басты беттен тауар қосыңыз.',
+        'continue_shopping' => 'Сатып алуды жалғастыру',
+        'quantity' => 'Саны',
+        'update' => 'Жаңарту',
+        'remove' => 'Жою',
+        'summary' => 'Барлығы',
+        'items_count' => 'Тауарлар',
+        'total' => 'Сома',
+        'demo_note' => 'Бұл демо-режим: себет нақты төлем жүргізбейді.',
+        'to_checkout' => 'Тапсырысты рәсімдеу',
+    ],
+
+    'checkout' => [
+        'title' => 'Тапсырысты рәсімдеу',
+        'subtitle' => ':city қаласына жеткізу үшін деректерді көрсетіңіз',
+        'empty_cart' => 'Себет бос. Рәсімдеу алдында букеттер қосыңыз.',
+        'customer_name' => 'Алушының аты',
+        'customer_phone' => 'Телефон',
+        'phone_placeholder' => '+7 (___) ___-__-__',
+        'phone_invalid' => 'Нөмірді +7 (XXX) XXX-XX-XX форматында енгізіңіз',
+        'delivery_address' => 'Жеткізу мекенжайы',
+        'delivery_date' => 'Жеткізу күні',
+        'notes' => 'Тапсырысқа түсініктеме',
+        'city' => 'Қала',
+        'summary' => 'Сіздің тапсырысыңыз',
+        'subtotal' => 'Тауарлар',
+        'delivery_fee' => 'Жеткізу',
+        'grand_total' => 'Барлығы',
+        'submit' => 'Тапсырысты рәсімдеу',
+        'whatsapp_hint' => 'Жібергеннен кейін тапсырысты растау үшін WhatsApp ашылады.',
+        'order_note_delivery_date' => 'Жеткізу күні: :date',
+        'whatsapp_intro' => ':shop дүкеніне жаңа тапсырыс',
+        'whatsapp_orders' => 'Тапсырыс нөмірлері: :ids',
+        'whatsapp_customer' => 'Клиент: :name, тел. :phone',
+    ],
+
+    'page' => [
+        'subtitle' => ':name — :city',
+    ],
+
+    'defaults' => [
+        'working_hours' => 'күн сайын 09:00–21:00',
+        'address' => 'телефон арқылы нақтылаңыз',
+    ],
+
+    'flash' => [
+        'cart_added' => '":name" тауары себетке қосылды.',
+        'cart_updated' => 'Себет жаңартылды.',
+        'cart_removed' => 'Тауар себеттен жойылды.',
+        'insufficient_stock' => 'Қоймада жеткілікті тауар жоқ.',
+        'checkout_saved' => 'Тапсырыс сақталды. Жіберу үшін WhatsApp-қа өтеміз.',
+    ],
+];

@@ -1,0 +1,19 @@
+{
+    email {$CADDY_EMAIL}
+    on_demand_tls {
+        ask http://web/internal/tls/allow?domain={host}
+    }
+}
+
+:80 {
+    redir https://{host}{uri} permanent
+}
+
+:443 {
+    tls {
+        on_demand
+    }
+
+    encode zstd gzip
+    reverse_proxy web:80
+}
