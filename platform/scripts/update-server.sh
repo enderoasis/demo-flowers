@@ -39,8 +39,8 @@ git pull --ff-only
 echo "Rebuilding and starting containers..."
 $COMPOSE_CMD up -d --build
 
-echo "Installing/refreshing PHP dependencies..."
-$COMPOSE_CMD run --rm composer install --no-interaction --prefer-dist --no-progress
+echo "Installing/refreshing PHP dependencies in app container..."
+$COMPOSE_CMD exec app composer install --no-interaction --prefer-dist --no-progress
 
 echo "Running migrations..."
 $COMPOSE_CMD exec app php artisan migrate --force

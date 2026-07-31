@@ -39,8 +39,8 @@ fi
 echo "Building and starting containers..."
 $COMPOSE_CMD up -d --build
 
-echo "Installing PHP dependencies in Composer container..."
-$COMPOSE_CMD run --rm composer install --no-interaction --prefer-dist --no-progress
+echo "Installing PHP dependencies in app container (has required PHP extensions)..."
+$COMPOSE_CMD exec app composer install --no-interaction --prefer-dist --no-progress
 
 APP_KEY_VALUE="$(grep -E '^APP_KEY=' .env | cut -d'=' -f2- || true)"
 if [[ -z "${APP_KEY_VALUE}" ]]; then

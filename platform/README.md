@@ -21,7 +21,7 @@ docker compose up -d --build
 ### Установка PHP-зависимостей в контейнере
 
 ```bash
-docker compose run --rm composer install --no-interaction --prefer-dist
+docker compose exec app composer install --no-interaction --prefer-dist
 ```
 
 ### Первичная настройка Laravel в контейнере
